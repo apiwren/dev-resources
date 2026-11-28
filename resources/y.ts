@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'Yahoo Finance Turbo',
+        description:
+            'Yahoo Finance quotes, charts, fundamentals, options, screeners and earnings as JSON. Free plan on RapidAPI. Not affiliated with Yahoo.',
+        categories: ['Scraping'],
+        url: 'https://rapidapi.com/apiwren-apiwren-default/api/yahoo-finance-turbo',
+        keywords: ['finance', 'stocks', 'api'],
+    },
+    {
         name: 'YAML Preflight',
         description:
             'Validate strict YAML, duplicate keys, and common GitHub Actions permission mistakes locally in your browser.',

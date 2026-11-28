@@ -426,6 +426,14 @@ export const resources: Resource[] = [
         keywords: ['static hosting', 'react', 'vite', 'github', 'cli', 'deployment', 'https'],
     },
     {
+        name: 'Shopify Stores',
+        description:
+            'Search 3.5 million Shopify stores by country, niche, app, theme and revenue band. Free plan on RapidAPI. Not affiliated with Shopify.',
+        categories: ['Marketing', 'Scraping'],
+        url: 'https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts',
+        keywords: ['shopify', 'leads', 'api'],
+    },
+    {
         name: 'ShopTalkShow',
         description: 'A weekly podcast about just building websites from Dave Rupert and Chris Coyier.',
         categories: ['Podcast', 'Programming'],
@@ -822,6 +830,14 @@ export const resources: Resource[] = [
             'Interactive Visualizations',
             'No Signup Required for CSV Analysis',
         ],
+    },
+    {
+        name: 'Spare Mailbox',
+        description:
+            'Disposable email inboxes for signup tests, with the OTP code and magic link extracted. Free plan on RapidAPI.',
+        categories: ['Email', 'Testing'],
+        url: 'https://rapidapi.com/apiwren-apiwren-default/api/spare-mailbox-temp-email-api',
+        keywords: ['temp email', 'otp', 'api'],
     },
     {
         name: 'Sparqo AI',
