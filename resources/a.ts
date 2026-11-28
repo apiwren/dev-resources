@@ -345,6 +345,14 @@ export const resources: Resource[] = [
         url: 'https://allyjs.io/',
     },
     {
+        name: 'Amazon Data',
+        description:
+            'Amazon search, product details, offers, reviews and best sellers for 23 marketplaces as JSON. Free plan on RapidAPI. Not affiliated with Amazon.',
+        categories: ['Scraping'],
+        url: 'https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers',
+        keywords: ['amazon', 'product data', 'price tracking', 'api'],
+    },
+    {
         name: 'Angular DevTools',
         description:
             'Angular DevTools extends Chrome DevTools adding Angular specific debugging and profiling capabilities. You can use Angular DevTools to understand the structure of your application and preview the state of the directive and the component instances. To get insights into the execution of the application, you can use the profiler tab, which shows you the individual change detection cycles, what triggered them, and how much time Angular spent in them.',
@@ -467,6 +475,14 @@ export const resources: Resource[] = [
             'Unleash the potential of your applications and accelerate development with a single API Key and access to 100s of APIs. Start for free.',
         categories: ['API Building'],
         url: 'https://apiverve.com/',
+    },
+    {
+        name: 'apiwren API Guides',
+        description:
+            'Python tutorials with runnable scripts for Amazon, eBay, Etsy, Shopify store, Yahoo Finance and temp email data APIs.',
+        categories: ['Learn', 'Scraping'],
+        url: 'https://apiwren.github.io/api-guides/',
+        keywords: ['python', 'tutorial', 'api', 'ecommerce'],
     },
     {
         name: 'ApparenceKit',

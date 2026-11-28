@@ -31,6 +31,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'chat', 'image generator', 'gpt', 'audio transcription', 'templates'],
     },
     {
+        name: 'eBay Data',
+        description:
+            'eBay search, item details, UPC and ISBN lookup and seller data on 14 eBay sites as JSON. Free plan on RapidAPI. Not affiliated with eBay.',
+        categories: ['Scraping'],
+        url: 'https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller',
+        keywords: ['ebay', 'product data', 'api'],
+    },
+    {
         name: 'Eclipse',
         description:
             'The Eclipse Foundation - home to a global community, the Eclipse IDE, Jakarta EE and over 375 open source projects, including runtimes, tools and frameworks.',
@@ -157,6 +165,14 @@ export const resources: Resource[] = [
         description: 'Strap in and take your React applications to the next level.',
         categories: ['Learn', 'Programming'],
         url: 'https://epicreact.dev/',
+    },
+    {
+        name: 'Etsy Data',
+        description:
+            'Etsy search, listings, shops and reviews as JSON without an Etsy developer account. Free plan on RapidAPI. Not affiliated with Etsy.',
+        categories: ['Scraping'],
+        url: 'https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews',
+        keywords: ['etsy', 'product data', 'api'],
     },
     {
         name: 'EveryInfra',
